@@ -1,0 +1,29 @@
+{
+    "scheme_details": {
+        "title": "Scheme Details",
+        "search_placeholder": "Search",
+        "nav_label": "NAV as on {{date}}",
+        "day_change": "Day Change",
+        "return_analysis": "Return Analysis",
+        "sip_returns": "SIP Returns",
+        "lumpsum_returns": "Lumpsum Returns",
+        "key_stats": "Key Stats",
+        "allocation_analysis": "Allocation Analysis",
+        "riskometer": "Riskometer",
+        "fund_manager": "Fund Manager",
+        "similar_funds": "Funds in this category",
+        "invest_now": "Invest Now",
+        "monthly_sip": "Monthly SIP",
+        "one_time": "One Time",
+        "calculate_returns": "Calculate Returns",
+        "risk_level": "Risk Level",
+        "graph_filters": {
+            "1m": "1M",
+            "6m": "6M",
+            "1y": "1Y",
+            "3y": "3Y",
+            "5y": "5Y",
+            "all": "All"
+        }
+    }
+}

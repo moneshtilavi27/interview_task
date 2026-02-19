@@ -1,0 +1,173 @@
+{
+    "scheme_info": {
+        "name": "Parag Parikh Flexi Cap Fund",
+        "tags": [
+            "Equity",
+            "Flexi Cap",
+            "Very High Risk"
+        ],
+        "risk_level": "Very High",
+        "nav": "78.45",
+        "nav_date": "22 Feb 2024",
+        "day_change": "0.85",
+        "day_change_percentage": "1.09"
+    },
+    "graph_data": [
+        {
+            "date": "2023-01-01",
+            "value": 50
+        },
+        {
+            "date": "2023-02-01",
+            "value": 52
+        },
+        {
+            "date": "2023-03-01",
+            "value": 51
+        },
+        {
+            "date": "2023-04-01",
+            "value": 55
+        },
+        {
+            "date": "2023-05-01",
+            "value": 58
+        },
+        {
+            "date": "2023-06-01",
+            "value": 57
+        },
+        {
+            "date": "2023-07-01",
+            "value": 60
+        },
+        {
+            "date": "2023-08-01",
+            "value": 62
+        },
+        {
+            "date": "2023-09-01",
+            "value": 65
+        },
+        {
+            "date": "2023-10-01",
+            "value": 64
+        },
+        {
+            "date": "2023-11-01",
+            "value": 70
+        },
+        {
+            "date": "2023-12-01",
+            "value": 75
+        },
+        {
+            "date": "2024-01-01",
+            "value": 78.45
+        }
+    ],
+    "return_analysis": {
+        "sip_returns": [
+            {
+                "period": "1Y",
+                "fund": 25.5,
+                "benchmark": 20.0
+            },
+            {
+                "period": "3Y",
+                "fund": 45.0,
+                "benchmark": 35.0
+            },
+            {
+                "period": "5Y",
+                "fund": 70.0,
+                "benchmark": 60.0
+            }
+        ],
+        "lumpsum_returns": [
+            {
+                "period": "1Y",
+                "fund": 28.5,
+                "benchmark": 22.0
+            },
+            {
+                "period": "3Y",
+                "fund": 48.0,
+                "benchmark": 38.0
+            },
+            {
+                "period": "5Y",
+                "fund": 75.0,
+                "benchmark": 65.0
+            }
+        ]
+    },
+    "key_stats": [
+        {
+            "label": "Min Investment",
+            "value": "₹ 1,000"
+        },
+        {
+            "label": "Fund Size",
+            "value": "₹ 56,000 Cr"
+        },
+        {
+            "label": "Expense Ratio",
+            "value": "0.65%"
+        },
+        {
+            "label": "Exit Load",
+            "value": "1% for 365 days"
+        },
+        {
+            "label": "Tax",
+            "value": "15% STCG"
+        },
+        {
+            "label": "Lock-in",
+            "value": "No Lock-in"
+        }
+    ],
+    "allocation": [
+        {
+            "sector": "Financial",
+            "percentage": 30
+        },
+        {
+            "sector": "Technology",
+            "percentage": 25
+        },
+        {
+            "sector": "Automobile",
+            "percentage": 15
+        },
+        {
+            "sector": "Energy",
+            "percentage": 10
+        },
+        {
+            "sector": "Others",
+            "percentage": 20
+        }
+    ],
+    "fund_manager": {
+        "name": "Rajeev Thakkar",
+        "experience": "20+ Years",
+        "description": "Mr. Rajeev Thakkar is the Chief Investment Officer and Director at PPFAS Mutual Fund. He has over two decades of experience in the capital markets."
+    },
+    "riskometer_value": "Very High",
+    "similar_funds": [
+        {
+            "name": "HDFC Flexi Cap Fund",
+            "return_1y": "22.5%"
+        },
+        {
+            "name": "SBI Flexi Cap Fund",
+            "return_1y": "21.0%"
+        },
+        {
+            "name": "Axis Flexi Cap Fund",
+            "return_1y": "18.5%"
+        }
+    ]
+}

@@ -1,0 +1,234 @@
+{
+    "success": "1",
+    "result": [
+        {
+            "mf_schemes": [
+                {
+                    "scheme_id": 955,
+                    "scheme_name": "ICICI Prudential Retirement Fund - Pure Equity Plan - Growth",
+                    "scheme_code": "IC3287-GR",
+                    "isin": "INF109KC1TQ6",
+                    "min_lumpsum_amount": 5000,
+                    "benchmark_index_name": "NIFTY 500 TRI",
+                    "category_id": 1,
+                    "category_name": "Equity",
+                    "sub_category_id": 23,
+                    "sub_category_name": "Flexi Cap",
+                    "amc_name": "ICICI Prudential Asset Management Company Limited",
+                    "amc_code": "ICICIPrudentialMutualFund_MF",
+                    "amc_color_codes": "#F5B999",
+                    "amc_id": 22,
+                    "amc_address1": "One BKC ,  A Wing ,",
+                    "amc_phone": "",
+                    "amc_full_name": "ICICIPrudentialMutualFund",
+                    "amc_address2": "13th Floor, Bandra Kurla Complex,",
+                    "amc_address3": "",
+                    "amc_address4": "Mumbai",
+                    "amc_address5": "400051",
+                    "aum_value": "1642.46Cr",
+                    "nav_date": "2026-02-06T00:00:00.000Z",
+                    "nav_value": 34,
+                    "nav_change_percentage": "",
+                    "min_investment": 5000,
+                    "one_year_return": 16.56,
+                    "investor_rating": "",
+                    "investor_rating_text": "",
+                    "weekly": 2.16,
+                    "monthly": -1.31,
+                    "three_month": 0.65,
+                    "six_month": 6.22,
+                    "three_year_return": 25.84,
+                    "five_year_return": 21.44,
+                    "description": "",
+                    "amc_image_icons": "https://bajajcapital.s3.ap-south-1.amazonaws.com/mutual_fund/amc/icici_prudential_mutual_fund.png",
+                    "lock_in_period": "1825",
+                    "exit_load": "Nil",
+                    "rta": "CAMS",
+                    "listing_date": "2019-02-27",
+                    "plan_type": "Growth",
+                    "min_sip_amount": 100,
+                    "fund_rating": "5",
+                    "colour_name": "Very High",
+                    "scheme_sip_freequency": "DAILY",
+                    "riskometer_value": "Very High",
+                    "scheme_objective": "The scheme seeks to generate long-term capital appreciation and income generation to investors from a portfolio that is predominantly invested in equity and equity related securities.",
+                    "minimum_amount": 100,
+                    "scheme_type_ai": "retirement",
+                    "scheme_description_ai": "Pure equity retirement plan targeting long-term capital appreciation.",
+                    "bajaj_amc_id": 14,
+                    "purchase_allowed": "Y",
+                    "sip_flag": "Y",
+                    "is_index_fund": 0,
+                    "is_etf_fof_fund": 0,
+                    "analytics_data": {
+                        "beta": "1.08",
+                        "alpha": "6.28",
+                        "pescore": "32.35253919",
+                        "plan_id": 39053,
+                        "treynor": "15.76",
+                        "rsquared": "0.91",
+                        "isin_code": "INF109KC1TQ6",
+                        "as_on_date": "2026-01-31",
+                        "Drawdown_1Y": "23.35",
+                        "Drawdown_3Y": "52.60",
+                        "sharpe_ratio": "1.17",
+                        "sortino_ratio": "1.71",
+                        "DividendYield_1Y": "",
+                        "DividendYield_3Y": "",
+                        "information_ratio": "1.59",
+                        "standard_deviation": "14.51"
+                    },
+                    "expense_ratio": 2.13,
+                    "sip_returns": [
+                        {
+                            "month": "3M",
+                            "percentage": "8.38"
+                        },
+                        {
+                            "month": "6M",
+                            "percentage": "9.70"
+                        },
+                        {
+                            "month": "1Y",
+                            "percentage": "17.26"
+                        },
+                        {
+                            "month": "3Y",
+                            "percentage": "19.34"
+                        },
+                        {
+                            "month": "MAX",
+                            "percentage": "22.05"
+                        }
+                    ],
+                    "lumpsum_return": [
+                        {
+                            "month": "3M",
+                            "percentage": 0.65
+                        },
+                        {
+                            "month": "6M",
+                            "percentage": 6.22
+                        },
+                        {
+                            "month": "1Y",
+                            "percentage": 16.56
+                        },
+                        {
+                            "month": "3Y",
+                            "percentage": 25.84
+                        },
+                        {
+                            "month": "MAX",
+                            "percentage": 19.26
+                        }
+                    ],
+                    "is_user_wishlist_added": 0,
+                    "is_user_cart_added": 0,
+                    "frequency_details": [
+                        {
+                            "id": 7578,
+                            "scheme_code": "IC3287-GR",
+                            "sip_frequency": "DAILY",
+                            "sip_minimum_gap": 0,
+                            "sip_maximum_gap": 100
+                        },
+                        {
+                            "id": 7579,
+                            "scheme_code": "IC3287-GR",
+                            "sip_frequency": "MONTHLY",
+                            "sip_minimum_gap": 0,
+                            "sip_maximum_gap": 60
+                        }
+                    ],
+                    "mf_sector_details": [
+                        {
+                            "sector_code": 12195,
+                            "isin": "INF109KC1TQ6",
+                            "sector_name": "Materials",
+                            "percentage_assets": 26.31
+                        },
+                        {
+                            "sector_code": 12118,
+                            "isin": "INF109KC1TQ6",
+                            "sector_name": "Financial",
+                            "percentage_assets": 18.24
+                        },
+                        {
+                            "sector_code": 12267,
+                            "isin": "INF109KC1TQ6",
+                            "sector_name": "Technology",
+                            "percentage_assets": 11.51
+                        },
+                        {
+                            "sector_code": 11924,
+                            "isin": "INF109KC1TQ6",
+                            "sector_name": "Consumer Discretionary",
+                            "percentage_assets": 10.69
+                        },
+                        {
+                            "sector_code": 11964,
+                            "isin": "INF109KC1TQ6",
+                            "sector_name": "Industrials",
+                            "percentage_assets": 9.92
+                        }
+                    ],
+                    "latest_nav": 34,
+                    "latest_nav_date": "2026-02-06",
+                    "per_day_nav": "0.0100",
+                    "per_day_nav_percentage": "0.03",
+                    "nav_json": [
+                        {
+                            "nav": 10.01,
+                            "nav_date": "2019-02-28",
+                            "adjusted_nav": 10.01,
+                            "scheme_code": 955
+                        },
+                        {
+                            "nav": 10.01,
+                            "nav_date": "2019-03-01",
+                            "adjusted_nav": 10.01,
+                            "scheme_code": 955
+                        },
+                        {
+                            "nav": 11.50,
+                            "nav_date": "2020-03-01",
+                            "adjusted_nav": 11.50,
+                            "scheme_code": 955
+                        },
+                        {
+                            "nav": 15.20,
+                            "nav_date": "2021-03-01",
+                            "adjusted_nav": 15.20,
+                            "scheme_code": 955
+                        },
+                        {
+                            "nav": 20.10,
+                            "nav_date": "2022-03-01",
+                            "adjusted_nav": 20.10,
+                            "scheme_code": 955
+                        },
+                        {
+                            "nav": 24.50,
+                            "nav_date": "2023-03-01",
+                            "adjusted_nav": 24.50,
+                            "scheme_code": 955
+                        },
+                        {
+                            "nav": 30.00,
+                            "nav_date": "2024-03-01",
+                            "adjusted_nav": 30.00,
+                            "scheme_code": 955
+                        },
+                        {
+                            "nav": 34.00,
+                            "nav_date": "2025-02-01",
+                            "adjusted_nav": 34.00,
+                            "scheme_code": 955
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

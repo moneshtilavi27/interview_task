@@ -1,50 +1,57 @@
-# Welcome to your Expo app 👋
+# Scheme Details App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+This project implements the Scheme Details Screen as per the provided requirements using React Native (Expo), TypeScript, and Skia for graph rendering.
 
-## Get started
+## Setup Steps
 
-1. Install dependencies
+1.  **Clone the repository** (if applicable) or navigate to the project directory.
+2.  **Install dependencies**:
+    ```bash
+    npm install
+    ```
+    Ensure you have `expo` and `react-native` environment set up.
+3.  **Run the application**:
+    - For Android:
+      ```bash
+      npx expo start --android
+      ```
+    - For iOS:
+      ```bash
+      npx expo start --ios
+      ```
+    - For Web:
+      ```bash
+      npx expo start --web
+      ```
 
-   ```bash
-   npm install
-   ```
+## Architecture Explanation
 
-2. Start the app
+The project follows a clean, component-based architecture:
 
-   ```bash
-   npx expo start
-   ```
+-   **/src**: Contains all source code.
+    -   **/components**: Reusable UI components.
+        -   **/common**: Generic components like `Button`, `Accordion` (with smooth layout animation).
+        -   **/details**: Specific components for the Scheme Details screen (`NavGraph`, `ReturnAnalysis`, `Riskometer`, etc.).
+    -   **/screens**: Screen components (`SchemeDetailsScreen`).
+    -   **/data**: JSON data files (`dummyData.json`).
+    -   **/locales**: i18n configuration and JSON files (`en.json`, `i18n.ts`).
+    -   **/constants**, **/hooks**: Support files.
 
-In the output, you'll find options to open the app in a
+**Key Design Decisions:**
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+-   **Modular Components**: Each section of the screen (Returns, Graph, Stats) is a separate component for reusability and maintainability.
+-   **Skia for Graphs**: Used `@shopify/react-native-skia` for high-performance and smooth graph rendering with gradient support.
+-   **i18n**: All text is centralized in `en.json` to support future localization.
+-   **Accordion Pattern**: Used `LayoutAnimation` for smooth expand/collapse behavior without heavy external libraries.
+-   **Dummy Data**: Data is loaded asynchronously to simulate API behavior.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## Assumptions Made
 
-## Get a fresh project
+-   **Graph Smoothness**: Used Cubic Bezier interpolation logic for smoother curves in the NAV graph.
+-   **Return Calculator**: Used a simplified formula for SIP (Future Value of Annuity) and Lumpsum (Compound Interest) for demonstration purposes, assuming a fixed 12% return rate.
+-   **Riskometer**: Implemented as a visual bar with a highlight based on the provided risk level string.
+-   **Navigation**: Assumed a simple Stack navigation setup via Expo Router, with the header hidden to allow custom implementation if needed (though `SchemeHeader` serves as the top content).
 
-When you're ready, run:
+## Time Taken
 
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+-   Implementation: ~1 hour (AI Assisted)
